@@ -1,10 +1,13 @@
 
+## RapidWeaver 6 Compatible
 
 <hr>
 *History below this point from LogHound*
 
-### [Version 1.22](https://github.com/yourhead/faqmaker/raw/v2.90.7/downloads/faqmaker_latest_rw6.zip) Apr 6, 2015
+### [Version 2.90.7](https://github.com/yourhead/faqmaker/raw/v2.90.7/downloads/faqmaker_latest_rw6.zip) Apr 6, 2015
 
+
+## RapidWeaver 5 Compatible
 
 ### [Version 1.22](https://github.com/yourhead/faqmaker/raw/v1.22.0/downloads/FaqMaker_1.22.dmg) May 2, 2010
 
