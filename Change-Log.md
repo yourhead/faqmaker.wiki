@@ -1,18 +1,18 @@
 
 
-### [Version 1.22](https://github.com/yourhead/faqmaker/blob/v1.22.0/downloads/FaqMaker_1.22.dmg) May 2, 2010
+### [Version 1.22](https://github.com/yourhead/faqmaker/raw/v1.22.0/downloads/FaqMaker_1.22.dmg) May 2, 2010
 
  - Fixed a problem where the PDF links didn't show up properly.
 
-### [Version 1.21](https://github.com/yourhead/faqmaker/blob/v1.21.0/downloads/FaqMaker_1.21.dmg) Jan 17, 2010
+### [Version 1.21](https://github.com/yourhead/faqmaker/raw/v1.21.0/downloads/FaqMaker_1.21.dmg) Jan 17, 2010
 
  - Fixed a Link Panel problem if a faq entry was set to not publish.
 
-### [Version 1.19](https://github.com/yourhead/faqmaker/blob/v1.19.0/downloads/FaqMaker_1.19.dmg) Dec 18, 2009
+### [Version 1.19](https://github.com/yourhead/faqmaker/raw/v1.19.0/downloads/FaqMaker_1.19.dmg) Dec 18, 2009
 
  - Fixes lightbox problem introduced in 1.18
 
-### [Version 1.18](https://github.com/yourhead/faqmaker/blob/v1.18.0/downloads/FaqMaker_1.18.dmg) Dec 17, 2009
+### [Version 1.18](https://github.com/yourhead/faqmaker/raw/v1.18.0/downloads/FaqMaker_1.18.dmg) Dec 17, 2009
 
  - You can now specify the PDF File name to something besides 'faq.pdf'
  - FaqMaker now confirms when you delete a row
