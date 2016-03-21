@@ -1,3 +1,4 @@
+## FAQMaker Quick Start
 ### Add a FAQMaker page
 
 1. Click the Add button in the RapidWeaver toolbar.
