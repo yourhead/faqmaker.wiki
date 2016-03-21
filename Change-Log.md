@@ -44,23 +44,23 @@
  - Fixed a problem where the lightbox busy graphic would not appear if the page was not in a folder by itself
  - Added Sparkle Support
 
-### [Version 1.08](https://github.com/yourhead/faqmaker/raw/v1.0.8/downloads/FaqMaker_1.08.dmg) May 28, 2008
+### [Version 1.08](https://github.com/yourhead/faqmaker/raw/v1.0.8/downloads/FaqMaker_1_08.dmg) May 28, 2008
 
  - RW4.0 and RW3.6 compatible
  - Fancy new theme ("Columns") which puts the questions in a column next to the answers.
 
-### [Version 1.04](https://github.com/yourhead/faqmaker/raw/v1.0.4/downloads/FaqMaker_1.04.dmg) Jan 14, 2008
+### [Version 1.04](https://github.com/yourhead/faqmaker/raw/v1.0.4/downloads/FaqMaker_1_04.dmg) Jan 14, 2008
 
  - Fixed js-kit in lightbox entries
  - New version of smoothbox to help rendering in some cases
  - Fixed a problem where assets were not being picked up properly
 
-### [Version 1.02](https://github.com/yourhead/faqmaker/raw/v1.0.2/downloads/FaqMaker_1.02.dmg) Nov 8, 2007
+### [Version 1.02](https://github.com/yourhead/faqmaker/raw/v1.0.2/downloads/FaqMaker_1_02.dmg) Nov 8, 2007
 
  - Fixed a problem when linking to faq items with link panel
  - RSS feeds now show up in the safari menu bar
 
-### [Version 1.01](https://github.com/yourhead/faqmaker/raw/v1.0.1/downloads/FaqMaker_1.01.dmg) Oct 21, 2007
+### [Version 1.01](https://github.com/yourhead/faqmaker/raw/v1.0.1/downloads/FaqMaker_1_01.dmg) Oct 21, 2007
 
  - Fixed a problem with "updated tags" not showing up.
  - Added a 'glossary' theme that arranges the questions, many to a line on top -- Thanks to the crazy guys at the RapidWeaver forums for this one.
